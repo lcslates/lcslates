@@ -2,7 +2,7 @@
 
 Chris here. 
 
-I'm building SaaS and Tech projects for <a href="https://acmestud.io" rel="nofollow">Acme Studio</a>. 
+I'm building; <a href="https://acmestud.io" rel="nofollow">Acme Studio</a>. 
 
 🔭Working on <a href="https://cuppa.ai">Cuppa AI</a>
 🔭Working on <a href="https://shipped.digital">Shipped Digital</a>
